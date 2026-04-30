@@ -8,6 +8,8 @@
     "start": "next start"
   },
   "dependencies": {
+    "@sfpy/node-core": "^0.3.5",
+    "axios": "^1.15.2",
     "next": "16.1.3",
     "react": "19.2.3",
     "react-dom": "19.2.3",
